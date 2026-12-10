@@ -8,10 +8,8 @@
   <!-- Large bold headline -->
   <text x="72" y="198" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="86" font-weight="700" letter-spacing="-2.8">Linux CVE Audit.</text>
 
-  <!-- Two-tone subtitle (muted + bold white) -->
-  <text x="72" y="256" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="28">
-    <tspan fill="#8e8e93" font-weight="400">Read-only VPS checks for </tspan><tspan fill="#ffffff" font-weight="600">Dec 2026 CVEs, IPv6 &amp; ML-KEM.</tspan>
-  </text>
+  <!-- Subtitle (uniform grey) -->
+  <text x="72" y="256" fill="#8e8e93" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="28" font-weight="400">Read-only VPS checks for Dec 2026 CVEs, IPv6 &amp; ML-KEM.</text>
 
   <!-- Clean dark terminal card -->
   <rect x="72" y="312" width="1136" height="192" rx="20" fill="#0d0d10" stroke="#26262b" stroke-width="1.5"/>
