@@ -1,18 +1,26 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="PrivateByte linux-dec2026-audit banner" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/license-MIT-111317?style=flat-square&labelColor=090a0b" alt="MIT License" />
+  <img src="https://img.shields.io/badge/mode-read--only-111317?style=flat-square&labelColor=090a0b" alt="Read-Only" />
+  <img src="https://img.shields.io/badge/dependencies-zero-111317?style=flat-square&labelColor=090a0b" alt="Zero Dependencies" />
+  <a href="https://privatebyte.com/post-quantum-checker"><img src="https://img.shields.io/badge/PrivateByte-Post--Quantum%20Checker-fafafa?style=flat-square&labelColor=090a0b" alt="Post-Quantum Checker" /></a>
+</p>
+
 # Linux VPS December 2026 Security Audit (`linux-dec2026-audit`)
 
 A lightweight, **read-only**, zero-dependency Bash script to inspect a Linux VPS against the major December 2026 kernel, provisioning, and cryptographic advisories in under 3 seconds.
 
 ## What It Checks
 
-1. **Kernel & Distro Backport Pointers (`CVE-2026-143532` & `CVE-2026-139281`)**
-   * Reports distribution, booted kernel (`uname -r`), installed kernel packages (`dpkg`/`rpm`), and `/var/run/reboot-required`.
-   * Checks RPM changelogs where available and prints direct Debian/Ubuntu security-tracker links rather than guessing patch status from upstream kernel numbers alone.
-2. **`cloud-init` Provisioning Permissions (`CVE-2026-122155` / `USN-9759-1`)**
-   * Reports installed `cloud-init` version, checks for OpenStack datasource traces, and flags world-readable permissions on sensitive metadata files (`/run/cloud-init/instance-data-sensitive.json`, `user-data.txt`).
-3. **Dual-Stack IPv6 & Wildcard Socket Exposure**
-   * Enumerates non-loopback IPv6 listeners (`[::]:*`) and wildcard IPv4 listeners (`0.0.0.0:*`) via `ss`, plus UFW `IPV6=yes` status.
-4. **OpenSSH Hybrid Post-Quantum Key Exchange Readiness**
-   * Verifies whether your OpenSSH build supports `mlkem768x25519-sha256` (ML-KEM-768 + X25519) or `sntrup761x25519-sha512`.
+| Check Layer | Advisories / Standards | Behavior |
+|---|---|---|
+| **Kernel & Backport Pointers** | `CVE-2026-143532` (TCP hijack), `CVE-2026-139281` (IPv6 Netfilter) | Reports distro, `uname -r`, installed `dpkg`/`rpm` packages, `/var/run/reboot-required`, RPM changelogs, and vendor tracker URLs |
+| **`cloud-init` Provisioning** | `CVE-2026-122155` / Canonical `USN-9759-1` | Reports `cloud-init` version, OpenStack datasource traces, and flags world-readable metadata files |
+| **Dual-Stack Socket Exposure** | IPv6 `[::]:*` & IPv4 `0.0.0.0:*` listeners | Enumerates non-loopback IPv6/wildcard sockets via `ss` and checks UFW `IPV6=yes` |
+| **Post-Quantum OpenSSH KEX** | `mlkem768x25519-sha256` / `sntrup761x25519-sha512` | Inspects `ssh -Q kex` for hybrid post-quantum key exchange support |
 
 ## Usage
 
