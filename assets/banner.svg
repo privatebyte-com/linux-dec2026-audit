@@ -9,7 +9,7 @@
   <text x="72" y="198" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="86" font-weight="700" letter-spacing="-2.8">Linux CVE Audit.</text>
 
   <!-- Subtitle (uniform grey) -->
-  <text x="72" y="256" fill="#8e8e93" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="28" font-weight="400">Read-only VPS checks for Dec 2026 CVEs, IPv6 &amp; ML-KEM.</text>
+  <text x="72" y="256" fill="#8e8e93" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif" font-size="25" font-weight="400">Read-only VPS checks for Use-After-Rebirth, Apache HTTP/2 &amp; ML-KEM.</text>
 
   <!-- Clean dark terminal card -->
   <rect x="72" y="312" width="1136" height="192" rx="20" fill="#0d0d10" stroke="#26262b" stroke-width="1.5"/>
@@ -21,9 +21,9 @@
   <circle cx="154" cy="344" r="6.5" fill="#43434a"/>
 
   <!-- Right terminal tag -->
-  <text x="1174" y="350" text-anchor="end" fill="#8e8e93" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,monospace" font-size="18" font-weight="500">&lt;/&gt; audit.sh</text>
+  <text x="1174" y="350" text-anchor="end" fill="#8e8e93" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,monospace" font-size="18" font-weight="500">&lt;/&gt; audit.sh v1.1</text>
 
   <!-- Terminal command lines -->
   <text x="104" y="428" xml:space="preserve" fill="#f5f5f7" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,monospace" font-size="23" font-weight="500">chmod +x audit.sh &amp;&amp; ./audit.sh</text>
-  <text x="104" y="468" xml:space="preserve" fill="#7c7c85" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,monospace" font-size="23" font-weight="400">  # read-only · CVE-2026-143532 · 139281 · 122155</text>
+  <text x="104" y="468" xml:space="preserve" fill="#7c7c85" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Monaco,Consolas,monospace" font-size="23" font-weight="400">  # 143204 · 143466 · 137827 · 143532 · 139281 · 122155</text>
 </svg>
